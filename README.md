@@ -1,5 +1,8 @@
 # card_ref
 
+
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](./LICENSE)
+
 A deterministic, content addressed reference to an A2A AgentCard.
 
     card_ref = "sha256:" + SHA-256(JCS(AgentCard without the signatures field))
