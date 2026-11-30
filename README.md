@@ -74,3 +74,11 @@ Every element recomputes independently from retained bytes, so each one can be v
 ## Licence
 
 Apache 2.0. Copyright (c) 2026 AlgoVoi (chopmob-cloud).
+
+## Related
+
+<!-- related:begin -->
+- [`AlgoVoi-A2A-Task`](https://github.com/chopmob-cloud/AlgoVoi-A2A-Task): content-addressed refs for A2A task delegations
+- [`AlgoVoi-A2A-Artifact`](https://github.com/chopmob-cloud/AlgoVoi-A2A-Artifact): content-addressed refs for A2A task outputs
+- [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate): the JCS (RFC 8785) canonicalisation substrate underneath
+<!-- related:end -->
